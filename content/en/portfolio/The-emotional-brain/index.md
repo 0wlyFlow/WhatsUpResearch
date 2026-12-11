@@ -116,3 +116,16 @@ These new insights into emotional processing, and especially its temporal compon
 > - Seeley WW. 2019. The salience network: a neural system for perceiving and responding to homeostatic demands. *The Journal of Neuroscience* 39:9878–9882 (https://doi.org/10.1523/JNEUROSCI.1138-17.2019)
 > - Visser M, Jefferies E, Embleton KV, Lambon Ralph MA. 2012. Both the middle temporal gyrus and the ventral anterior temporal area are crucial for multimodal semantic processing: distortion-corrected fMRI evidence for a double gradient of information convergence in the temporal lobes. *Journal of Cognitive Neuroscience* 24:1766–1778 (https://doi.org/10.1162/jocn_a_00244)
 > - Waugh CE, Shing EZ, Avery BM. 2015. Temporal dynamics of emotional processing in the brain. *Emotion Review* 7:323–329 (https://doi.org/10.1177/1754073915590615)
+
+To discover the summarized version: 
+<div style="width: 100%; max-width: 900px; margin: auto;">
+  <video
+    controls
+    playsinline
+    preload="auto"
+    style="width: 100%; height: auto; display: block;"
+  >
+    <source src="/videos/clip_eng.mp4" type="video/mp4">
+    Your browser does not support video playback.
+  </video>
+</div>
